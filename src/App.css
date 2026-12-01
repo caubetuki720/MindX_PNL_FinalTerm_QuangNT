@@ -1,0 +1,81 @@
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial;
+  color: #333;
+}
+
+.container {
+  width: 480px;
+  margin: 50px auto;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.tabs {
+  display: flex;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 20px;
+}
+
+.tabs button {
+  width: 33.33%;
+  padding: 12px;
+  background: white;
+  border: none;
+  border-bottom: 3px solid transparent;
+  cursor: pointer;
+}
+
+.tabs .selected { border-bottom-color: #2f80ed; }
+
+.add-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.add-form input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+}
+
+.add-form button {
+  width: 90px;
+  background: #2f80ed;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.task label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.done { text-decoration: line-through; }
+
+.delete-all {
+  display: block;
+  margin: 30px 0 0 auto;
+  padding: 10px 15px;
+  background: #eb5757;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
